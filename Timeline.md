@@ -38,5 +38,5 @@
 
 ## Sunday 10/27
 - Update README
-- Prepare presentation
+- Prepare for presentation
 - Front-End functionality test 3
